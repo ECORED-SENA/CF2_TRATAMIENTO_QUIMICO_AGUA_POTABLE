@@ -2,23 +2,23 @@
 .curso-main-container.pb-3
   BannerInterno
   .container.tarjeta.tarjeta--blanca.p-4.p-md-5.mb-5
-    .titulo-principal.color-acento-contenido
+    .titulo-principal.color-acento-contenido(data-aos="flip-up")
       .titulo-principal__numero
         span 3
       h1 Dosificación química
     
-    .row.mb-5.align-items-center
-      .col-lg-5.mb-3.mb-lg-0
-        .bg-color-11.tarjeta.px-4.py-5.h-100(data-aos="fade-left")
-          p(data-aos="fade-left") La dosificación química en los procesos de potabilización es un método controlado que consiste en añadir sustancias químicas como coagulantes, estabilizadores de pH y desinfectantes al agua cruda durante su tratamiento. El objetivo es remover cargas contaminantes, de tal forma que se cumpla con los parámetros de calidad del agua para el consumo humano. 
-      .col-lg-4.mb-3.mb-lg-0
+    .row.align-items-center
+      .col-lg-4.mb-4.mb-lg-0
+        .bg-color-11.tarjeta.p-4.h-100(data-aos="fade-left")
+          p.mb-0 La dosificación química en los procesos de potabilización es un método controlado que consiste en añadir sustancias químicas como coagulantes, estabilizadores de pH y desinfectantes al agua cruda durante su tratamiento. El objetivo es remover cargas contaminantes, de tal forma que se cumpla con los parámetros de calidad del agua para el consumo humano. 
+      .col-lg-4.mb-4.mb-lg-0
         figure
-          img(src="@/assets/curso/tema3/1.png" data-aos="zoom-in")
-      .col-lg-3.mb-3.mb-lg-0(data-aos="fade-left")
-        img(src="@/assets/curso/tema3/2.svg", style="max-width: 90px").mb-3
-        p.mb-0 Estas sustancias se aplican en puntos específicos de la planta y en cantidades calculadas, dependiendo de las características del agua y de los objetivos del tratamiento.
+          img(src="@/assets/curso/tema3/1.png" data-aos="zoom-in", style="max-width: 410px").m-auto
+      .col-lg-4
+        .bg-color-11.tarjeta.p-4.h-100(data-aos="fade-right")
+          img(src="@/assets/curso/tema3/2.svg", style="max-width: 100px").mb-3
+          p.mb-0 Estas sustancias se aplican en puntos específicos de la planta y en cantidades calculadas, dependiendo de las características del agua y de los objetivos del tratamiento.
 
-    
     separador
 
     #t_3_1.titulo-segundo.color-acento-contenido(data-aos="flip-up")
@@ -34,7 +34,7 @@
         .bg-color-7.p-4(data-aos="fade-left")
           p.mb-0 Estas sustancias se incorporan en puntos estratégicos de la planta, en cantidades previamente calculadas, según las características del agua y los objetivos del tratamiento.
     
-    p.mb-5 Para garantizar una dosificación química efectiva y segura, deben aplicarse los siguientes principios:
+    p.mb-5(data-aos="fade-left") Para garantizar una dosificación química efectiva y segura, deben aplicarse los siguientes principios:
 
     .row.mb-5
       .col-lg-3.mb-3.mb-lg-0
@@ -56,7 +56,7 @@
     #t_3_2.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 3.2 Consideraciones de las variables fisicoquímicas
     
-    p.mb-5 Para una dosificación adecuada de insumos químicos en el tratamiento del agua, es fundamental tener en cuenta diversas variables fisicoquímicas que influyen directamente en la eficacia del proceso:
+    p.mb-5(data-aos="fade-left") Para una dosificación adecuada de insumos químicos en el tratamiento del agua, es fundamental tener en cuenta diversas variables fisicoquímicas que influyen directamente en la eficacia del proceso:
 
     TabsC.color-acento-contenido.mb-5
       .p-3.p-md-4(titulo="pH")
@@ -101,7 +101,7 @@
     #t_3_3.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 3.3 Errores comunes
     
-    p.mb-5 En los procesos de tratamiento de agua potable, es fundamental evitar ciertos errores frecuentes en la dosificación química. A continuación se detallan los más comunes, junto con sus consecuencias:
+    p.mb-5(data-aos="fade-left") En los procesos de tratamiento de agua potable, es fundamental evitar ciertos errores frecuentes en la dosificación química. A continuación, se detallan los más comunes, junto con sus consecuencias:
 
     .row.mb-5
       .col-lg-3.mb-3.mb-lg-0.order-lg-2
@@ -123,19 +123,20 @@
     #t_3_4.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 3.4 Unidades de medida
     
-    p.mb-5 En la operación de plantas de tratamiento de agua potable, es indispensable utilizar correctamente las unidades de medida, tanto para la medición del caudal como para la dosificación de insumos químicos.
+    p.mb-5(data-aos="fade-left") En la operación de plantas de tratamiento de agua potable, es indispensable utilizar correctamente las unidades de medida, tanto para la medición del caudal como para la dosificación de insumos químicos.
 
     .titulo-con-imagen.mb-5(data-aos="fade-right")
       .titulo-con-imagen__fondo
         img.titulo-con-imagen__imagen(src="@/assets/componentes/1.png")
         h3.titulo-con-imagen__texto Medición del caudal
-    .row.mb-5.justify-content-center
+    
+    .row.mb-5.align-items-center.justify-content-center
       .col-lg-4.mb-3.mb-lg-0
         figure
           img(src="@/assets/curso/tema3/10.png", data-aos="zoom-in")
       .col-lg-6
         .bg-color-7.p-4(data-aos="fade-left")
-          p.mb-5 Es fundamental medir con precisión el caudal del agua cruda, ya que este valor es clave para calcular las cantidades adecuadas de productos químicos a aplicar.
+          p Es fundamental medir con precisión el caudal del agua cruda, ya que este valor es clave para calcular las cantidades adecuadas de productos químicos a aplicar.
           ul.lista-ul--color
             li.mb-0.d-flex
               i.fas.fa-circle-check
@@ -149,10 +150,10 @@
         img.titulo-con-imagen__imagen(src="@/assets/componentes/1.png")
         h3.titulo-con-imagen__texto Unidades para la dosificación de insumos químicos
       
-    p.mb-5 A continuación se presentan las unidades más comunes empleadas en la dosificación química dentro del proceso de potabilización:
+    p.mb-5(data-aos="fade-left") A continuación, se presentan las unidades más comunes empleadas en la dosificación química dentro del proceso de potabilización:
 
     .row.justify-content-center
-      .col-lg-7
+      .col-lg-7(data-aos="fade-down")
         .titulo-sexto.color-acento-contenido
           h5 Tabla 1.
           span Unidad de medida
@@ -181,14 +182,14 @@
     #t_3_5.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 3.5 Fórmulas por tipo de insumo
     
-    p.mb-5 Las fórmulas de cálculo para la dosificación de insumos en la potabilización de agua pueden variar dependiendo de las condiciones técnicas de operación de la planta y de los manuales propios de cada planta; a continuación, se presentan ejemplos para el cálculo de la dosificación de algunos coagulantes y desinfectantes.
+    p.mb-5(data-aos="fade-left") Las fórmulas de cálculo para la dosificación de insumos en la potabilización de agua pueden variar dependiendo de las condiciones técnicas de operación de la planta y de los manuales propios de cada planta; a continuación, se presentan ejemplos para el cálculo de la dosificación de algunos coagulantes y desinfectantes.
 
     .titulo-con-imagen.mb-5(data-aos="fade-right")
       .titulo-con-imagen__fondo
         img.titulo-con-imagen__imagen(src="@/assets/componentes/1.png")
         h3.titulo-con-imagen__texto Dosificación hidroxicloruro de aluminio (PAC)
     
-    p.mb-5 Tomando como referencia el manual de operación de la planta de agua potable del Centro de Gestión y Desarrollo Sostenible Surcolombiano (2019), cuando se aplica diluido, la fórmula para la dosificación cuando se tratan caudales bajos inferiores a (1 L/s) en plantas para pequeñas poblaciones, es:
+    p(data-aos="fade-left") Tomando como referencia el manual de operación de la planta de agua potable del Centro de Gestión y Desarrollo Sostenible Surcolombiano (2019), cuando se aplica diluido, la fórmula para la dosificación cuando se tratan caudales bajos inferiores a (1 L/s) en plantas para pequeñas poblaciones, es:
 
     .bg-full-width.bg-color-13
       .px-4.p-md-5
@@ -201,7 +202,8 @@
 
         p.mb-0 <b>Q</b>: caudal de agua cruda en L/s
         p.mb-0 <b>Dosis óptima</b>: dosis calculada con la prueba de jarras expresada en mg/L
-        p <b>C</b>: concentración de la solución expresada en mg/mL
+        p.mb-0 <b>C</b>: concentración de la solución expresada en mg/mL
+        p #[b 60]: factor de conversión para pasar segundos a minutos 
 
         p.mb-5 Cuando se aplica concentrado, la fórmula para dosificar es la siguiente:
 
@@ -214,7 +216,7 @@
 
         p.mb-0 <b>Q</b>: caudal de agua cruda en L/s
         p.mb-0 <b>Dosis óptima</b>: dosis calculada con la prueba de jarras expresada en mg/L
-        p <b>C</b>: concentración de la solución expresada en mg/mL
+        p #[b 22]: factor de concentración que hace referencia al contenido de aluminio en el compuesto químico. 
 
         p.mb-5 Concentración que hace referencia al contenido de aluminio del compuesto químico
 
@@ -223,14 +225,14 @@
             img.titulo-con-imagen__imagen(src="@/assets/componentes/1.png")
             h3.titulo-con-imagen__texto Dosificación de sulfato de aluminio
         
-    p.mb-5 Es uno de los coagulantes más tradicionales, ideal para aguas con turbiedad moderada a alta.
+    p.mb-5(data-aos="fade-left") Es uno de los coagulantes más tradicionales, ideal para aguas con turbiedad moderada a alta.
 
     .row.mb-5.justify-content-center.mb-5
       .col-lg-5.order-lg-2.mb-3.mb-lg-0
         figure
           img(src="@/assets/curso/tema3/13.svg", data-aos="zoom-in")
 
-    p Dónde:
+    p(data-aos="fade-left") Dónde:
 
     p.mb-0 <b>Q</b>: caudal de agua cruda en L/s
     p.mb-0 <b>Dosis óptima</b>: dosis calculada con la prueba de jarras expresada en mg/L
@@ -243,49 +245,52 @@
           .titulo-con-imagen__fondo
             img.titulo-con-imagen__imagen(src="@/assets/componentes/1.png")
             h3.titulo-con-imagen__texto Dosificación de cloro gaseoso
-        p.mb-5 Utilizado en sistemas de desinfección a gran escala por su alta efectividad y estabilidad.
+        
+        p.mb-5(data-aos="fade-left") Utilizado en sistemas de desinfección a gran escala por su alta efectividad y estabilidad.
 
         .row.mb-5.justify-content-center.mb-5
           .col-lg-5.order-lg-2.mb-3.mb-lg-0
             figure
               img(src="@/assets/curso/tema3/14.svg", data-aos="zoom-in")
         
-        p Dónde:
+        p(data-aos="fade-left") Dónde:
 
         p.mb-0 <b>Q</b>: caudal de agua cruda en L/s
         p.mb-0 <b>Dosis óptima</b>: dosis de cloro a aplicar; en algunos casos en planta, se busca que el agua tenga la máxima concentración permitida según resolución 2115 de 2007, que para el cloro residual es de 2 mg/L.
         p.mb-0 <b>454</b>: gramos que tiene una libra americana.
-        p.mb-5 <b>1000</b>: factor de conversión para pasar g a mg.
+        p.mb-0 <b>1000</b>: factor de conversión para pasar g a mg.
+        p.mb-5 #[b 86400]: factor de conversión para pasar segundos a día.
 
         .titulo-con-imagen.mb-5(data-aos="fade-right")
           .titulo-con-imagen__fondo
             img.titulo-con-imagen__imagen(src="@/assets/componentes/1.png")
             h3.titulo-con-imagen__texto Dosificación de cloro liquido
-        p.mb-5 Cuando se aplica cloro en forma diluida, la fórmula para la dosificación en plantas que tratan caudales bajos (menores a 1 L/s), típicas de pequeñas poblaciones, es:
+      
+      p.mb-5(data-aos="fade-left") Cuando se aplica cloro en forma diluida, la fórmula para la dosificación en plantas que tratan caudales bajos (menores a 1 L/s), típicas de pequeñas poblaciones, es:
 
         .row.justify-content-center
           .col-lg-5.order-lg-2.mb-3.mb-lg-0
             figure
               img(src="@/assets/curso/tema3/15.svg", data-aos="zoom-in")
     
-    p Dónde:
+    p(data-aos="fade-left") Dónde:
 
     p.mb-0 <b>Q</b>: caudal de agua cruda en L/s
     p.mb-0 <b>Dosis cloro</b>: cantidad de cloro a aplicar; En algunos casos, se busca alcanzar la concentración máxima permitida de cloro residual en el agua tratada, según la Resolución 2115 de 2007, la cual establece un límite de 2 mg/L.
-    p.mb-5 <b>C</b>: concentración de la solución de cloro, expresada en mg/mL.
+    p.mb-0 <b>C</b>: concentración de la solución de cloro, expresada en mg/mL.
+    p.mb-5 #[b 60]: factor de conversión para pasar segundos a minutos.
 
     .row.justify-content-center
       .col-lg-10
-        .bg-color-2.mb-5(data-aos="fade-down")
+        .bg-color-2(data-aos="fade-left")
           .row.justify-content-center.align-items-center
             .col-lg-auto.mb-3.mb-lg-0
               figure
                 img(src='@/assets/curso/tema3/16.png', alt='')
             .col-lg
               .p-4
-                p.mb-0(data-aos="fade-up") La dosificación de cloro sólido puede variar según la concentración del producto, el caudal de tratamiento y las condiciones técnicas de la planta. En estos casos, es esencial una correcta preparación de la solución para asegurar una desinfección eficaz y evitar situaciones de sobrecloración.
-
-
+                p La dosificación de cloro sólido puede variar según la concentración del producto, el caudal de tratamiento y las condiciones técnicas de la planta.
+                p.mb-0 En estos casos, es esencial una correcta preparación de la solución para asegurar una desinfección eficaz y evitar situaciones de sobrecloración.
 
 </template>
 

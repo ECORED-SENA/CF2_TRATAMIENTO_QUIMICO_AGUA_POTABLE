@@ -2,12 +2,12 @@
 .curso-main-container.pb-3
   BannerInterno
   .container.tarjeta.tarjeta--blanca.p-4.p-md-5.mb-5
-    .titulo-principal.color-acento-contenido
+    .titulo-principal.color-acento-contenido(data-aos="flip-up")
       .titulo-principal__numero
         span 2
       h1 Dosis óptima de coagulante
     
-    .bloque-texto-g.color-secundario.p-3.p-sm-4.p-md-5.mb-5
+    .bloque-texto-g.color-secundario.p-3.p-sm-4.p-md-5(data-aos="fade-right")
       .bloque-texto-g__img(
         :style="{'background-image': `url(${require('@/assets/curso/tema2/1.png')})`}"
       )
@@ -19,11 +19,11 @@
     #t_2_1.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 2.1 Consideraciones técnicas
     
-    p.mb-5 Los principales aspectos técnicos que deben considerarse para determinar la dosis óptima se presentan a continuación:
+    p.mb-5(data-aos="fade-right") Los principales aspectos técnicos que deben considerarse para determinar la dosis óptima se presentan a continuación:
 
-    .bg-full-width.bg-fondo-slider.mb-5
+    .bg-full-width.bg-fondo-slider
       .p-4.p-md-5
-        SlyderA(tipo="b").bg-white.p-4.tarjeta
+        SlyderA(tipo="b").bg-color-18.p-4.tarjeta
           .row.align-items-center.p-4.p-md-5
             .col-lg-5.order-2
               figure
@@ -52,35 +52,35 @@
     #t_2_2.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 2.2 Método de cálculo
     
-    p.mb-5 Para calcular la dosis óptima de coagulante, es necesario tener en cuenta el resultado obtenido mediante la prueba de jarras. Este se determina a partir del volumen de coagulante que, al ser agregado a una de las jarras, arrojó los mejores resultados en la remoción de turbiedad y color aparente. Una vez identificado el volumen óptimo, se multiplica por la concentración del coagulante (en mg/mL) para obtener la dosis óptima expresada en mg/L, considerando que cada jarra tiene una capacidad de 1 litro.
+    p.mb-5(data-aos="fade-right") Para calcular la dosis óptima de coagulante, es necesario tener en cuenta el resultado obtenido mediante la prueba de jarras. Este se determina a partir del volumen de coagulante que, al ser agregado a una de las jarras, arrojó los mejores resultados en la remoción de turbiedad y color aparente. Una vez identificado el volumen óptimo, se multiplica por la concentración del coagulante (expresada en mg/mL) y se convierte a mg/L para obtener la dosis óptima, considerando que cada jarra tiene una capacidad de 1 litro.
 
     h4.bg-color-9.p-3.tarjeta Ejemplo de cálculo
 
-    .row.mb-5.mt-5
-      .col-lg-5.order-lg-2.mb-3
+    .row.mb-4.mt-5
+      .col-lg-5.order-lg-2.mb-4
         figure
           img(src="@/assets/curso/tema2/5.png", data-aos="zoom-in")
-      .col-lg-7.order-lg-1
-        ul.lista-ul--color.mb-5
+      .col-lg-7.order-lg-1(data-aos="fade-right")
+        ul.lista-ul--color.mb-4
           li.mb-0.d-flex
             i.fas.fa-circle-check.bg-color-10
-            p.mb-0 Volumen óptimo: 5 mL de solución patrón
+            p.mb-0 Volumen óptimo: 5 mL de solución patrón.
           li.mb-0.d-flex
             i.fas.fa-circle-check.bg-color-10
-            p.mb-0 Concentración de la solución: 1 % (equivalente a 10 mg/mL)
+            p.mb-0 Concentración de la solución: 1 % (equivalente a 10 mg/mL).
         
         p.mb-5 El resultado que se obtiene se da en mg/L, dado que cada jarra tiene capacidad de 1 litro.
+
         figure
           img(src="@/assets/curso/tema2/7.svg", data-aos="zoom-in")
     
-    .bg-color-8.mb-5
+    .bg-color-8(data-aos="fade-left")
       .px-4.px-md-5.py-4
         .row.align-items-center
           .col-lg-auto
             img(src="@/assets/curso/tema2/6.svg", style="max-width: 90px").mx-auto
           .col-lg
             p.mb-0 La dosis óptima de coagulante puede variar según la calidad del agua cruda a tratar. Una variable clave es la turbiedad, la cual tiende a aumentar durante períodos de intensas precipitaciones en la zona de captación del agua.
-
 
 </template>
 

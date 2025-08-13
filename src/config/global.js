@@ -183,10 +183,10 @@ export default {
     {
       tema: 'Pruebas de jarras',
       referencia:
-        'ICONTEC (2010). Procedimiento para el ensayo de coagulación -floculación en un recipiente con agua o método de jarras.',
-      tipo: 'Norma Técnica Colombiana',
+        'Agua integral. (2022). ¿Por qué la prueba de jarras está relacionada con el tratamiento de aguas?',
+      tipo: 'Página web',
       link:
-        'https://e-collection-icontec-org.bdigital.sena.edu.co/pdfview/viewer.aspx?locale=en-US&Q=AD90541E52F7CAFD7C448E55D04EF2E1&Req= ',
+        'https://aquaintegral.co/prueba-de-jarras-y-el-tratamiento-de-aguas/',
     },
   ],
   glosario: [
